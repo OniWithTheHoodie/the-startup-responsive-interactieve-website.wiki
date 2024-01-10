@@ -1,3 +1,7 @@
+# Omschrijving
+
+Frameless had voor de NL design al een ontwerp gemaakt ik heb op papier zelf een ontwerp gemaakt omdat zij hadden gevraagd of ik alleen de content wil maken de navbar en sidebar was al gemaakt. Ik heb een mobiele en desktop versie vanuit de figma design gemaakt.
+
 # Mobile
 
 ![20240110_105158](https://github.com/OniWithTheHoodie/the-startup-responsive-interactieve-website/assets/144009897/43e6c4ff-c230-4573-837c-8928577ae590)
