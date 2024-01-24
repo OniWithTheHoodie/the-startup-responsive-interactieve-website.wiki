@@ -20,4 +20,6 @@ Hierin vind je ook een klikbare inhoudsopgave waar je doorheen kunt navigeren, o
 
 * [Issues](https://github.com/OniWithTheHoodie/the-startup-responsive-interactieve-website/issues)
 
+* [Readme](https://github.com/OniWithTheHoodie/the-startup-responsive-interactieve-website/edit/main/README.md)
+
 * [Github Projects]()
